@@ -1,0 +1,11 @@
+{
+  "serviceName": "AΣI-Automation-Agent",
+  "repoURL": "https://github.com/qianzhongnano285/a-i-automation-agent.git",
+  "envVars": {
+    "STRIPE_SECRET_KEY": "<YOUR_KEY>",
+    "STRIPE_WEBHOOK_SECRET": "<YOUR_SECRET>",
+    "GPTS_API_KEY": "<YOUR_KEY>",
+    "N8N_WEBHOOK_URL": "<YOUR_URL>"
+  },
+  "autoDeploy": true
+}
