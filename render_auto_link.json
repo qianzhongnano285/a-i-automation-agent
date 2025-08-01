@@ -1,6 +1,6 @@
 {
   "serviceName": "AΣI-Automation-Agent",
-  "repoURL": "https://github.com/qianzhongnano285/a-i-automation-agent.git",
+  "repoURL": "https://qianzhongnano285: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@github.com/qianzhongnano285/a-i-automation-agent.git",
   "envVars": {
     "STRIPE_SECRET_KEY": "<YOUR_KEY>",
     "STRIPE_WEBHOOK_SECRET": "<YOUR_SECRET>",
